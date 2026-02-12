@@ -1,0 +1,79 @@
+https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&daily=weather_code,temperature_2m_max,temperature_2m_min&hourly=temperature_2m,weather_code&current=temperature_2m,relative_humidity_2m,apparent_temperature,wind_speed_10m,weather_code,pressure_msl
+
+https://geocoding-api.open-meteo.com/v1/search?name=Hyderabad&count=1&language=en&format=json
+
+
+WEATHER_ICONS = {
+  0: "☀️",
+  1: "🌤️",
+  2: "⛅",
+  3: "☁️",
+
+  45: "🌫️",
+  48: "🌫️",
+
+  51: "🌦️",
+  53: "🌦️",
+  55: "🌧️",
+
+  61: "🌧️",
+  63: "🌧️",
+  65: "🌧️",
+
+  71: "🌨️",
+  73: "🌨️",
+  75: "🌨️",
+  77: "🌨️",
+
+  80: "🌦️",
+  81: "🌧️",
+  82: "🌧️",
+
+  85: "🌨️",
+  86: "🌨️",
+
+  95: "⛈️",
+  96: "⛈️",
+  99: "⛈️"
+};
+
+
+WEATHER_DESCRIPTIONS = {
+  0: "Clear Sky",
+  1: "Mainly Clear",
+  2: "Partly Cloudy",
+  3: "Overcast",
+
+  45: "Fog",
+  48: "Rime Fog",
+
+  51: "Light Drizzle",
+  53: "Moderate Drizzle",
+  55: "Dense Drizzle",
+
+  61: "Slight Rain",
+  63: "Moderate Rain",
+  65: "Heavy Rain",
+
+  71: "Slight Snow",
+  73: "Moderate Snow",
+  75: "Heavy Snow",
+  77: "Snow Grains",
+
+  80: "Slight Rain Showers",
+  81: "Moderate Rain Showers",
+  82: "Violent Rain Showers",
+
+  85: "Slight Snow Showers",
+  86: "Heavy Snow Showers",
+
+  95: "Thunderstorm",
+  96: "Thunderstorm with Hail",
+  99: "Thunderstorm with Heavy Hail"
+};
+
+
+🌤️
+
+
+☀️
